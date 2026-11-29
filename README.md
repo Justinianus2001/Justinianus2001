@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_I Want To Know All Gods Thoughts; All The Rest Are Just Details._*"
+> *"_Woman Was God'S Second Mistake._*"
 >
-> — **Albert Einstein** *(Updated: 11/28/2026)*
+> — **Friedrich Nietzsche** *(Updated: 11/29/2026)*
 <!-- QUOTE:END -->
 
 ---
