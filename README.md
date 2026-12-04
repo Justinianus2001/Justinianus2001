@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_To be able to give away riches is mandatory if you wish to possess them. This is the only way that you will be truly rich._*"
+> *"_The Very Essence Of Instinct Is That It'S Followed Independently Of Reason._*"
 >
-> — **Muhammad Ali** *(Updated: 12/02/2026)*
+> — **Charles Darwin** *(Updated: 12/04/2026)*
 <!-- QUOTE:END -->
 
 ---
