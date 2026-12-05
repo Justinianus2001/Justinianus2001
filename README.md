@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_The Very Essence Of Instinct Is That It'S Followed Independently Of Reason._*"
+> *"_As long as you are pure of heart, you speak the truth._*"
 >
-> — **Charles Darwin** *(Updated: 12/04/2026)*
+> — **Umar ibn Al-Khattāb (R.A)** *(Updated: 12/05/2026)*
 <!-- QUOTE:END -->
 
 ---
