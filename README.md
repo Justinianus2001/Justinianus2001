@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_As long as you are pure of heart, you speak the truth._*"
+> *"_Intelligence Is The Wife, Imagination Is The Mistress, Memory Is The Servant._*"
 >
-> — **Umar ibn Al-Khattāb (R.A)** *(Updated: 12/05/2026)*
+> — **Victor Hugo** *(Updated: 12/06/2026)*
 <!-- QUOTE:END -->
 
 ---
