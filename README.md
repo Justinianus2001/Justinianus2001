@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_Intelligence Is The Wife, Imagination Is The Mistress, Memory Is The Servant._*"
+> *"_The World We Have Created Is A Product Of Our Thinking._*"
 >
-> — **Victor Hugo** *(Updated: 12/06/2026)*
+> — **Albert Einstein** *(Updated: 12/07/2026)*
 <!-- QUOTE:END -->
 
 ---
