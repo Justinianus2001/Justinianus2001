@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_The World We Have Created Is A Product Of Our Thinking._*"
+> *"_Sell your cleverness and buy bewilderment._*"
 >
-> — **Albert Einstein** *(Updated: 12/07/2026)*
+> — **Rumi** *(Updated: 12/08/2026)*
 <!-- QUOTE:END -->
 
 ---
