@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_Sell your cleverness and buy bewilderment._*"
+> *"_Hold yourselves accountable before you are held accountable._*"
 >
-> — **Rumi** *(Updated: 12/08/2026)*
+> — **Umar ibn Al-Khattāb (R.A)** *(Updated: 12/09/2026)*
 <!-- QUOTE:END -->
 
 ---
