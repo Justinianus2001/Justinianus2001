@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_Hold yourselves accountable before you are held accountable._*"
+> *"_That all you got, George?_*"
 >
-> — **Umar ibn Al-Khattāb (R.A)** *(Updated: 12/09/2026)*
+> — **Muhammad Ali** *(Updated: 12/10/2026)*
 <!-- QUOTE:END -->
 
 ---
