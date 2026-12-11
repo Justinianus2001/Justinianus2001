@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_That all you got, George?_*"
+> *"_In Modern War... You Will Die Like A Dog For No Good Reason._*"
 >
-> — **Muhammad Ali** *(Updated: 12/10/2026)*
+> — **Ernest Hemingway** *(Updated: 12/11/2026)*
 <!-- QUOTE:END -->
 
 ---
