@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_I looked for God. I went to a temple and I didn't find him there. Then I went to a church and I didn't find him there. The I went to a mosque and I didn't find him there. Then finally I looked in my heart and there he was._*"
+> *"_No One Changes The World Who Isn'T Obsessed._*"
 >
-> — **Rumi** *(Updated: 12/12/2026)*
+> — **Billie Jean King** *(Updated: 12/13/2026)*
 <!-- QUOTE:END -->
 
 ---
