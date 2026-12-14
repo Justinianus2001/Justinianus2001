@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_No One Changes The World Who Isn'T Obsessed._*"
+> *"_It's just a job. Grass grows, birds fly, waves pound the sand. I beat people up._*"
 >
-> — **Billie Jean King** *(Updated: 12/13/2026)*
+> — **Muhammad Ali** *(Updated: 12/14/2026)*
 <!-- QUOTE:END -->
 
 ---
