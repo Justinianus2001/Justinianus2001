@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_It's just a job. Grass grows, birds fly, waves pound the sand. I beat people up._*"
+> *"_I Will Prepare And Some Day My Chance Will Come._*"
 >
-> — **Muhammad Ali** *(Updated: 12/14/2026)*
+> — **Abraham Lincoln** *(Updated: 12/15/2026)*
 <!-- QUOTE:END -->
 
 ---
