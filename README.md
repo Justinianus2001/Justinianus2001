@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_I Will Prepare And Some Day My Chance Will Come._*"
+> *"_Eros Will Have Naked Bodies; Friendship Naked Personalities._*"
 >
-> — **Abraham Lincoln** *(Updated: 12/15/2026)*
+> — **C. S. Lewis** *(Updated: 12/16/2026)*
 <!-- QUOTE:END -->
 
 ---
