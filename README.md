@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_Lead such a life, that, when you die, the people may mourn you, and while you are alive they long for your company._*"
+> *"_I belong to no religion. My religion is love. Every heart is my temple._*"
 >
-> — **Ali ibn Abi Talib (R.A)** *(Updated: 12/17/2026)*
+> — **Rumi** *(Updated: 12/18/2026)*
 <!-- QUOTE:END -->
 
 ---
