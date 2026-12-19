@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_I belong to no religion. My religion is love. Every heart is my temple._*"
+> *"_If You Tell The Truth, You Don'T Have To Remember Anything._*"
 >
-> — **Rumi** *(Updated: 12/18/2026)*
+> — **Mark Twain** *(Updated: 12/19/2026)*
 <!-- QUOTE:END -->
 
 ---
