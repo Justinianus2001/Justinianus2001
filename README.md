@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_If You Tell The Truth, You Don'T Have To Remember Anything._*"
+> *"_This Is One Small Step For A Man, One Giant Leap For Mankind._*"
 >
-> — **Mark Twain** *(Updated: 12/19/2026)*
+> — **Neil Armstrong** *(Updated: 12/20/2026)*
 <!-- QUOTE:END -->
 
 ---
