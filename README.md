@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_This Is One Small Step For A Man, One Giant Leap For Mankind._*"
+> *"_Be Happy In The Moment, That'S Enough. Each Moment Is All We Need, Not More._*"
 >
-> — **Neil Armstrong** *(Updated: 12/20/2026)*
+> — **Mother Teresa** *(Updated: 12/21/2026)*
 <!-- QUOTE:END -->
 
 ---
