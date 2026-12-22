@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_Be Happy In The Moment, That'S Enough. Each Moment Is All We Need, Not More._*"
+> *"_He who aspires to paradise should learn to deal with people with kindness._*"
 >
-> — **Mother Teresa** *(Updated: 12/21/2026)*
+> — **Abu Bakr (R.A)** *(Updated: 12/22/2026)*
 <!-- QUOTE:END -->
 
 ---
