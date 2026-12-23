@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_He who aspires to paradise should learn to deal with people with kindness._*"
+> *"_A developed India by 2020, or even earlier, is not a dream. It need not be a mere vision in the minds of many Indians. It is a mission we can all take up - and succeed._*"
 >
-> — **Abu Bakr (R.A)** *(Updated: 12/22/2026)*
+> — **Abdul Kalam** *(Updated: 12/23/2026)*
 <!-- QUOTE:END -->
 
 ---
