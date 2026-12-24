@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_A developed India by 2020, or even earlier, is not a dream. It need not be a mere vision in the minds of many Indians. It is a mission we can all take up - and succeed._*"
+> *"_When Everything Seems To Be Going Against You, Remember That The Airplane Takes Off Against The Wind, Not With It._*"
 >
-> — **Abdul Kalam** *(Updated: 12/23/2026)*
+> — **Henry Ford** *(Updated: 12/24/2026)*
 <!-- QUOTE:END -->
 
 ---
