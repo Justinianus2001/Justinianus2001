@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_When Everything Seems To Be Going Against You, Remember That The Airplane Takes Off Against The Wind, Not With It._*"
+> *"_Denial Ain'T Just A River In Egypt._*"
 >
-> — **Henry Ford** *(Updated: 12/24/2026)*
+> — **Mark Twain** *(Updated: 12/25/2026)*
 <!-- QUOTE:END -->
 
 ---
