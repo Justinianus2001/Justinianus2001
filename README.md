@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_Denial Ain'T Just A River In Egypt._*"
+> *"_Everyone's life is a page in the human history irrespective of the position he or she holds or the work he or she performs._*"
 >
-> — **Mark Twain** *(Updated: 12/25/2026)*
+> — **Abdul Kalam** *(Updated: 12/26/2026)*
 <!-- QUOTE:END -->
 
 ---
