@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_I Put My Heart And My Soul Into My Work, And Have Lost My Mind In The Process._*"
+> *"_The Roots Of Education Are Bitter, But The Fruit Is Sweet._*"
 >
-> — **Vincent Van Gogh** *(Updated: 12/27/2026)*
+> — **Aristotle** *(Updated: 12/27/2026)*
 <!-- QUOTE:END -->
 
 ---
