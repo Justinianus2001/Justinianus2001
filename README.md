@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_Everyone's life is a page in the human history irrespective of the position he or she holds or the work he or she performs._*"
+> *"_I Put My Heart And My Soul Into My Work, And Have Lost My Mind In The Process._*"
 >
-> — **Abdul Kalam** *(Updated: 12/26/2026)*
+> — **Vincent Van Gogh** *(Updated: 12/27/2026)*
 <!-- QUOTE:END -->
 
 ---
