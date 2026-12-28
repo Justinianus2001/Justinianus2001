@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_The Roots Of Education Are Bitter, But The Fruit Is Sweet._*"
+> *"_Lovely days don't come to you, you should walk to them._*"
 >
-> — **Aristotle** *(Updated: 12/27/2026)*
+> — **Rumi** *(Updated: 12/28/2026)*
 <!-- QUOTE:END -->
 
 ---
