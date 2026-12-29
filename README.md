@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_Lovely days don't come to you, you should walk to them._*"
+> *"_Inside the Great Mystery that is, we don't really own anything. What is this competition we feel then, before we go, one at a time, through the same gate?_*"
 >
-> — **Rumi** *(Updated: 12/28/2026)*
+> — **Rumi** *(Updated: 12/29/2026)*
 <!-- QUOTE:END -->
 
 ---
