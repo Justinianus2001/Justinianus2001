@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_Inside the Great Mystery that is, we don't really own anything. What is this competition we feel then, before we go, one at a time, through the same gate?_*"
+> *"_There is no goodness in people who don't give advice, and there is no goodness in people who don't like to be advised._*"
 >
-> — **Rumi** *(Updated: 12/29/2026)*
+> — **Umar ibn Al-Khattāb (R.A)** *(Updated: 12/30/2026)*
 <!-- QUOTE:END -->
 
 ---
