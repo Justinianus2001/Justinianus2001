@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_There is no goodness in people who don't give advice, and there is no goodness in people who don't like to be advised._*"
+> *"_I Try To Build A Full Personality For Each Of Our Cartoon Characters - To Make Them Personalities._*"
 >
-> — **Umar ibn Al-Khattāb (R.A)** *(Updated: 12/30/2026)*
+> — **Walt Disney** *(Updated: 12/31/2026)*
 <!-- QUOTE:END -->
 
 ---
