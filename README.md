@@ -120,9 +120,9 @@ I am a **Software Engineer** specializing in **scalable backend architectures** 
 ### 💭 Daily Inspiration
 
 <!-- QUOTE:START -->
-> *"_Whoever Is Happy Will Make Others Happy Too._*"
+> *"_Wear gratitude like a cloak and it will feed every corner of your life._*"
 >
-> — **Anne Frank** *(Updated: 01/01/2027)*
+> — **Rumi** *(Updated: 01/02/2027)*
 <!-- QUOTE:END -->
 
 ---
